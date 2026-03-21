@@ -1,0 +1,10 @@
+[package]
+name = "contracts-std"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cosmwasm-std = "1.1.5"
+schemars = "0.8.10"
+serde = { version = "1.0.188", features = ["derive"] }
+tracing = "0.1.40"

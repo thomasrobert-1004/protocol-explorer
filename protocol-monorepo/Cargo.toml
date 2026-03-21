@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/node-core",
+    "crates/execution",
+    "crates/consensus",
+    "crates/data-availability",
+    "crates/crypto",
+    "crates/contracts-std",
+    "crates/sdk-rust",
+    "crates/cli",
+]

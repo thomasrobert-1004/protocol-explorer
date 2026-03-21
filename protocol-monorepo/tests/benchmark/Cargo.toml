@@ -1,0 +1,15 @@
+[package]
+name = "benchmark"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+node-core = { path = "../../crates/node-core" }
+consensus = { path = "../../crates/consensus" }
+execution = { path = "../../crates/execution" }
+tokio = { version = "1.32.0", features = ["full"] }
+criterion = "0.5.1"
+
+[[bench]]
+name = "tps_benchmark"
+harness = false

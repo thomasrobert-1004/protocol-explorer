@@ -1,0 +1,18 @@
+[package]
+name = "crypto"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ark-bls12-381 = "0.4.0"
+ark-ff = "0.4.0"
+ark-ec = "0.4.0"
+ark-serialize = "0.4.0"
+ark-std = "0.4.0"
+ark-crypto-primitives = { version = "0.4.0", features = ["crh", "signature"] }
+ark-poly = "0.4.0"
+ark-poly-commit = "0.4.0"
+halo2_proofs = "0.3.0"
+anyhow = "1.0.75"
+serde = { version = "1.0.188", features = ["derive"] }
+rand = "0.8.5"

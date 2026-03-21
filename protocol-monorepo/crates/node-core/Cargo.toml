@@ -1,0 +1,25 @@
+[package]
+name = "node-core"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "protocol-node"
+path = "src/main.rs"
+
+[dependencies]
+consensus = { path = "../consensus" }
+execution = { path = "../execution" }
+data-availability = { path = "../data-availability" }
+crypto = { path = "../crypto" }
+bridge = { path = "../../contracts/bridge" }
+tokio = { version = "1.32.0", features = ["full"] }
+anyhow = "1.0.75"
+serde = { version = "1.0.188", features = ["derive"] }
+serde_json = "1.0.107"
+clap = { version = "4.4.7", features = ["derive"] }
+tracing = "0.1.40"
+tracing-subscriber = "0.3.17"
+ark-bls12-381 = "0.4.0"
+jsonrpsee = { version = "0.20.0", features = ["server", "macros"] }
+axum = "0.6.20"

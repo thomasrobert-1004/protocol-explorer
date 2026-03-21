@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = [
+    "protocol-monorepo/crates/node-core",
+    "protocol-monorepo/crates/execution",
+    "protocol-monorepo/crates/consensus",
+    "protocol-monorepo/crates/data-availability",
+    "protocol-monorepo/crates/crypto",
+    "protocol-monorepo/crates/contracts-std",
+    "protocol-monorepo/crates/sdk-rust",
+    "protocol-monorepo/crates/cli",
+    "protocol-monorepo/contracts/bridge",
+    "protocol-monorepo/contracts/defi",
+    "protocol-monorepo/contracts/tokens",
+]
